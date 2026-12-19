@@ -1,0 +1,201 @@
+PatientID,Name,Age,Gender,DiagnosisID,AdmissionDate,DischargeDate,OutcomeID,TreatmentCost,DiagnosisName,OutcomeName,Length of stay,Abnormal Blood Sugar,Risk Score
+1,Edward Montes,68,M,2,22-03-2025,04-04-2025,1,4443,Diabetes,Recovered,13,High,High Risk
+2,Jessica Zimmerman,81,M,2,31-03-2025,02-04-2025,2,4265,Diabetes,Complicated,2,High,High Risk
+3,Gina Alexander,58,M,6,08-01-2025,13-03-2025,1,4188,COPD,Recovered,64,High,No Risk
+4,Lori Green,44,F,3,03-04-2025,05-04-2025,1,9783,Heart Disease,Recovered,2,High,No Risk
+5,Jack Logan,72,F,9,03-06-2025,04-06-2025,1,5005,Kidney Disease,Recovered,1,Normal,High Risk
+6,Melinda Robinson,37,F,4,31-03-2025,05-04-2025,1,5281,Asthma,Recovered,5,High,No Risk
+7,Sherry Robinson,50,F,1,11-06-2025,05-07-2025,2,2984,Hypertension,Complicated,24,Normal,High Risk
+8,James Watts,68,M,4,25-04-2025,19-06-2025,1,9136,Asthma,Recovered,55,Normal,High Risk
+9,Jeanne Butler,87,F,1,15-04-2025,17-04-2025,2,9790,Hypertension,Complicated,2,Normal,High Risk
+10,Benjamin Rogers,48,M,5,15-05-2025,19-05-2025,2,3639,Stroke,Complicated,4,High,High Risk
+11,Carol Sanchez,52,M,4,27-02-2025,18-04-2025,3,2827,Asthma,Deceased,50,High,High Risk
+12,Stacy Clark,40,F,8,24-04-2025,18-05-2025,2,4730,Arthritis,Complicated,24,Normal,High Risk
+13,Kimberly Chase,40,F,8,16-03-2025,07-06-2025,3,5531,Arthritis,Deceased,83,High,High Risk
+14,Cody Ryan,53,F,7,06-06-2025,10-06-2025,2,9147,Cancer,Complicated,4,Normal,High Risk
+15,Kimberly Alexander,82,F,3,30-04-2025,03-05-2025,2,6451,Heart Disease,Complicated,3,High,High Risk
+16,Olivia Roy,65,F,1,13-06-2025,15-06-2025,2,9151,Hypertension,Complicated,2,High,High Risk
+17,Sabrina Medina,69,F,1,21-01-2025,22-05-2025,3,7443,Hypertension,Deceased,121,Normal,High Risk
+18,Jennifer Wright,53,F,3,13-06-2025,22-06-2025,3,9300,Heart Disease,Deceased,9,Normal,High Risk
+19,Christian Lynch,32,F,6,18-05-2025,20-05-2025,1,4935,COPD,Recovered,2,High,No Risk
+20,Jorge Castillo,51,M,7,11-04-2025,09-07-2025,3,5876,Cancer,Deceased,89,Normal,High Risk
+21,Nicholas Wilcox,82,F,6,01-06-2025,11-06-2025,3,7959,COPD,Deceased,10,Normal,High Risk
+22,Toni Gomez,31,F,6,26-06-2025,03-07-2025,3,2126,COPD,Deceased,7,High,High Risk
+23,Emily King,53,M,6,09-04-2025,23-06-2025,3,5177,COPD,Deceased,75,Normal,High Risk
+24,Jordan Harris,73,F,3,05-02-2025,02-04-2025,1,5056,Heart Disease,Recovered,56,High,High Risk
+25,Adriana Rogers,59,M,6,06-04-2025,03-06-2025,3,2603,COPD,Deceased,58,High,High Risk
+26,Samuel Thompson,67,M,8,01-06-2025,02-06-2025,2,9966,Arthritis,Complicated,1,Normal,High Risk
+27,Brenda Huber,31,F,2,31-05-2025,01-06-2025,2,5449,Diabetes,Complicated,1,High,High Risk
+28,Brett Washington,89,M,5,06-02-2025,29-04-2025,3,8024,Stroke,Deceased,82,High,High Risk
+29,Katherine Gonzales,50,M,1,12-01-2025,14-01-2025,3,7109,Hypertension,Deceased,2,Normal,High Risk
+30,Jacqueline Bauer,62,M,1,23-04-2025,27-04-2025,2,6146,Hypertension,Complicated,4,High,High Risk
+31,Brittany Walker,41,M,5,13-01-2025,01-07-2025,2,9196,Stroke,Complicated,169,Normal,High Risk
+32,Tommy Atkinson,87,F,3,23-01-2025,27-01-2025,1,5533,Heart Disease,Recovered,4,Normal,High Risk
+33,Miss Kathryn Mitchell,51,M,4,09-04-2025,02-05-2025,2,5367,Asthma,Complicated,23,Normal,High Risk
+34,Steven Morales,73,F,3,15-04-2025,24-04-2025,2,5368,Heart Disease,Complicated,9,High,High Risk
+35,Anthony Frederick,54,M,1,30-01-2025,12-02-2025,3,5797,Hypertension,Deceased,13,High,High Risk
+36,Beverly Dillon,78,M,1,17-01-2025,11-04-2025,2,8922,Hypertension,Complicated,84,Normal,High Risk
+37,Monica Walker,56,M,5,23-04-2025,03-05-2025,1,7526,Stroke,Recovered,10,High,No Risk
+38,Russell Small,88,M,6,03-03-2025,22-03-2025,2,3792,COPD,Complicated,19,Normal,High Risk
+39,Matthew Rios,71,F,3,25-03-2025,26-03-2025,3,4861,Heart Disease,Deceased,1,Normal,High Risk
+40,Nicole Vargas,57,F,9,22-04-2025,12-06-2025,3,7732,Kidney Disease,Deceased,51,Normal,High Risk
+41,Richard Hill,89,M,5,27-03-2025,20-06-2025,2,5476,Stroke,Complicated,85,Normal,High Risk
+42,Bonnie Herman,45,M,8,21-05-2025,10-07-2025,3,5417,Arthritis,Deceased,50,Normal,High Risk
+43,Nicholas Wright,44,F,1,19-01-2025,07-05-2025,1,3645,Hypertension,Recovered,108,High,No Risk
+44,Kelsey Sanchez,76,M,5,26-06-2025,05-07-2025,1,8563,Stroke,Recovered,9,Normal,High Risk
+45,Deborah Little,80,M,3,10-04-2025,12-05-2025,2,3205,Heart Disease,Complicated,32,Normal,High Risk
+46,Mrs. Carol Andrade,73,M,1,20-05-2025,24-05-2025,2,5030,Hypertension,Complicated,4,High,High Risk
+47,Carlos Gutierrez,84,F,4,27-05-2025,05-06-2025,2,4872,Asthma,Complicated,9,Normal,High Risk
+48,Casey Schneider,81,F,5,17-03-2025,24-03-2025,3,5072,Stroke,Deceased,7,Normal,High Risk
+49,Lisa Frazier,86,F,7,09-01-2025,22-05-2025,1,3854,Cancer,Recovered,133,Normal,High Risk
+50,Katie Lawson,32,M,1,28-01-2025,07-03-2025,1,6021,Hypertension,Recovered,38,Normal,No Risk
+51,Mary Johnson,66,M,3,08-05-2025,03-06-2025,3,6662,Heart Disease,Deceased,26,Normal,High Risk
+52,Michael Maxwell,80,F,2,21-02-2025,01-05-2025,1,8514,Diabetes,Recovered,69,High,High Risk
+53,Patrick Mccormick,36,F,9,24-03-2025,28-03-2025,2,7031,Kidney Disease,Complicated,4,Normal,High Risk
+54,Bruce Jones,50,F,10,21-04-2025,09-06-2025,2,8030,Liver Disease,Complicated,49,Normal,High Risk
+55,Austin Huffman,38,F,6,24-05-2025,01-06-2025,2,4708,COPD,Complicated,8,Normal,High Risk
+56,Heather Peterson,68,M,10,27-04-2025,31-05-2025,1,5502,Liver Disease,Recovered,34,Normal,High Risk
+57,Justin Keller,47,F,3,10-03-2025,16-03-2025,2,9112,Heart Disease,Complicated,6,High,High Risk
+58,Robert Aguirre,33,M,8,09-04-2025,19-04-2025,3,3332,Arthritis,Deceased,10,High,High Risk
+59,Christopher Hoffman,54,F,8,20-05-2025,07-07-2025,3,9304,Arthritis,Deceased,48,Normal,High Risk
+60,Tamara Pacheco,89,M,2,25-01-2025,22-04-2025,1,2201,Diabetes,Recovered,87,Normal,High Risk
+61,Jared Hughes,43,F,6,29-06-2025,04-07-2025,3,5507,COPD,Deceased,5,Normal,High Risk
+62,Samantha Peck,79,F,7,03-05-2025,04-05-2025,3,8456,Cancer,Deceased,1,Normal,High Risk
+63,Jared Jacobs,87,F,2,22-02-2025,28-02-2025,1,6212,Diabetes,Recovered,6,Normal,High Risk
+64,Rachel Johnson,38,F,10,31-05-2025,03-06-2025,2,9833,Liver Disease,Complicated,3,Normal,High Risk
+65,Lauren Skinner,55,M,2,24-05-2025,31-05-2025,2,7032,Diabetes,Complicated,7,High,High Risk
+66,Tina Rodriguez PhD,82,F,10,26-02-2025,04-03-2025,2,9970,Liver Disease,Complicated,6,High,High Risk
+67,Shirley Spencer,31,M,1,08-02-2025,29-03-2025,1,2574,Hypertension,Recovered,49,Normal,No Risk
+68,Daniel Livingston,49,M,8,19-04-2025,24-04-2025,3,8387,Arthritis,Deceased,5,Normal,High Risk
+69,Stephen Wright,57,M,1,30-06-2025,07-07-2025,2,2536,Hypertension,Complicated,7,Normal,High Risk
+70,James Leblanc,76,M,9,11-02-2025,02-03-2025,2,3625,Kidney Disease,Complicated,19,Normal,High Risk
+71,John Dawson,89,F,6,16-06-2025,24-06-2025,1,4122,COPD,Recovered,8,High,High Risk
+72,Sharon Miller,36,M,7,22-05-2025,25-05-2025,2,9973,Cancer,Complicated,3,Normal,High Risk
+73,Rhonda Nichols,73,M,10,02-05-2025,06-05-2025,1,2385,Liver Disease,Recovered,4,Normal,High Risk
+74,William Mclaughlin,37,M,7,13-05-2025,19-05-2025,3,5281,Cancer,Deceased,6,High,High Risk
+75,Melissa Edwards,76,F,10,12-06-2025,14-06-2025,1,2474,Liver Disease,Recovered,2,High,High Risk
+76,Joshua Shaw,64,F,3,16-03-2025,31-03-2025,1,2417,Heart Disease,Recovered,15,High,No Risk
+77,Yolanda Tucker,43,F,2,26-05-2025,28-05-2025,1,8490,Diabetes,Recovered,2,Normal,No Risk
+78,Sarah Anderson,46,F,9,17-03-2025,24-03-2025,1,5600,Kidney Disease,Recovered,7,Normal,No Risk
+79,Meagan Larson,65,M,8,09-01-2025,21-05-2025,3,8783,Arthritis,Deceased,132,Normal,High Risk
+80,Kelly Huffman,79,M,10,15-03-2025,27-05-2025,3,7034,Liver Disease,Deceased,73,Normal,High Risk
+81,Sarah Rivas,69,F,7,25-05-2025,03-06-2025,2,2954,Cancer,Complicated,9,Normal,High Risk
+82,Erica Mills,33,M,9,07-01-2025,24-03-2025,3,6971,Kidney Disease,Deceased,76,Normal,High Risk
+83,Theodore Oliver,31,M,4,23-06-2025,25-06-2025,3,6858,Asthma,Deceased,2,Normal,High Risk
+84,Linda Mitchell,35,M,4,21-05-2025,27-05-2025,2,7298,Asthma,Complicated,6,Normal,High Risk
+85,Jason Harrington,83,F,1,17-06-2025,23-06-2025,3,3205,Hypertension,Deceased,6,High,High Risk
+86,Kim Salas DDS,71,F,8,19-06-2025,29-06-2025,1,6759,Arthritis,Recovered,10,High,High Risk
+87,Patrick Cantu,33,M,3,17-05-2025,22-05-2025,1,6120,Heart Disease,Recovered,5,Normal,No Risk
+88,Brenda Evans,83,F,7,27-06-2025,28-06-2025,2,3990,Cancer,Complicated,1,Normal,High Risk
+89,Christopher Burch,58,F,2,27-01-2025,15-05-2025,2,7299,Diabetes,Complicated,108,Normal,High Risk
+90,Stephanie Beard,47,F,2,02-05-2025,10-05-2025,2,6805,Diabetes,Complicated,8,High,High Risk
+91,James Boyer,55,F,7,05-01-2025,04-05-2025,1,5572,Cancer,Recovered,119,High,No Risk
+92,Julie Rhodes,73,F,6,29-01-2025,30-04-2025,3,7975,COPD,Deceased,91,High,High Risk
+93,Jennifer Howard,63,M,3,14-06-2025,23-06-2025,1,7280,Heart Disease,Recovered,9,High,No Risk
+94,Anthony Rodriguez,39,F,9,15-06-2025,17-06-2025,2,8320,Kidney Disease,Complicated,2,High,High Risk
+95,Alexander Rodgers,65,M,10,24-03-2025,14-04-2025,3,6380,Liver Disease,Deceased,21,High,High Risk
+96,Joshua Riley,43,M,6,16-05-2025,23-05-2025,3,6158,COPD,Deceased,7,High,High Risk
+97,Dennis Lynch,60,F,10,19-04-2025,02-06-2025,1,7098,Liver Disease,Recovered,44,Normal,No Risk
+98,Amanda Rivera,77,M,10,06-03-2025,08-03-2025,2,6757,Liver Disease,Complicated,2,Normal,High Risk
+99,Mark Miller,44,M,6,27-03-2025,21-05-2025,1,4713,COPD,Recovered,55,High,No Risk
+100,Cindy Rivas,37,M,1,25-05-2025,03-06-2025,3,4203,Hypertension,Deceased,9,Normal,High Risk
+101,Kenneth Holden,43,F,4,12-03-2025,21-05-2025,1,7588,Asthma,Recovered,70,Normal,No Risk
+102,Veronica Beard,52,F,10,14-02-2025,19-02-2025,1,5120,Liver Disease,Recovered,5,High,No Risk
+103,Jordan Perry,89,M,6,12-05-2025,22-05-2025,2,2966,COPD,Complicated,10,Normal,High Risk
+104,Jaime Jacobs,86,F,6,05-02-2025,13-06-2025,2,6944,COPD,Complicated,128,High,High Risk
+105,Brenda Hines,69,F,5,11-03-2025,12-04-2025,3,7203,Stroke,Deceased,32,Normal,High Risk
+106,Nancy Weber,50,F,1,08-06-2025,18-06-2025,1,5432,Hypertension,Recovered,10,Normal,No Risk
+107,Angela Schneider,45,F,8,19-01-2025,06-07-2025,1,2688,Arthritis,Recovered,168,Normal,No Risk
+108,Richard Osborne,74,M,5,18-04-2025,24-04-2025,1,6243,Stroke,Recovered,6,Normal,High Risk
+109,Autumn Garrett,47,M,5,16-06-2025,26-06-2025,3,5701,Stroke,Deceased,10,High,High Risk
+110,Patrick Webb,76,F,7,01-04-2025,05-04-2025,3,2341,Cancer,Deceased,4,Normal,High Risk
+111,Mrs. Amanda Bright MD,82,F,4,31-03-2025,05-06-2025,2,8619,Asthma,Complicated,66,Normal,High Risk
+112,Anthony Marshall,53,M,6,19-01-2025,30-01-2025,2,7182,COPD,Complicated,11,Normal,High Risk
+113,Kevin Vaughn,55,M,4,08-02-2025,10-02-2025,2,3724,Asthma,Complicated,2,High,High Risk
+114,Dawn Hicks,54,F,3,06-05-2025,07-05-2025,1,7479,Heart Disease,Recovered,1,Normal,No Risk
+115,Jeffrey Norris,89,M,7,22-06-2025,28-06-2025,1,8704,Cancer,Recovered,6,High,High Risk
+116,Antonio Ruiz,89,F,8,21-05-2025,25-05-2025,2,6422,Arthritis,Complicated,4,Normal,High Risk
+117,Sarah Mason,89,F,4,06-05-2025,11-05-2025,1,3792,Asthma,Recovered,5,Normal,High Risk
+118,Nicholas Lee,74,M,2,27-02-2025,07-06-2025,2,3759,Diabetes,Complicated,100,Normal,High Risk
+119,Dr. Edward Hebert,70,M,10,28-05-2025,30-05-2025,3,5212,Liver Disease,Deceased,2,Normal,High Risk
+120,Sara Huffman,58,F,3,02-03-2025,06-03-2025,2,2989,Heart Disease,Complicated,4,Normal,High Risk
+121,Ashley Rodriguez,44,F,1,07-05-2025,22-05-2025,3,4262,Hypertension,Deceased,15,High,High Risk
+122,Jennifer Ramirez,74,M,8,15-04-2025,17-04-2025,1,4482,Arthritis,Recovered,2,High,High Risk
+123,Amanda Richardson,30,F,3,16-06-2025,23-06-2025,2,2951,Heart Disease,Complicated,7,Normal,High Risk
+124,Jake Bryan,54,M,10,01-01-2025,24-02-2025,1,2722,Liver Disease,Recovered,54,Normal,No Risk
+125,James Barron,36,F,7,11-05-2025,16-05-2025,3,5389,Cancer,Deceased,5,Normal,High Risk
+126,Carmen Rosales,38,M,10,02-04-2025,05-07-2025,3,4079,Liver Disease,Deceased,94,Normal,High Risk
+127,Joseph Medina,53,M,5,23-04-2025,01-05-2025,3,4717,Stroke,Deceased,8,High,High Risk
+128,Nancy Mcmahon,30,M,10,02-06-2025,08-06-2025,1,4332,Liver Disease,Recovered,6,Normal,No Risk
+129,Lindsey Vargas,73,F,5,25-02-2025,13-06-2025,1,5376,Stroke,Recovered,108,High,High Risk
+130,Rhonda Nguyen,37,F,7,10-06-2025,13-06-2025,1,6524,Cancer,Recovered,3,Normal,No Risk
+131,Charles Martin,53,M,9,15-06-2025,21-06-2025,1,3500,Kidney Disease,Recovered,6,High,No Risk
+132,Christina Curtis,40,F,5,27-04-2025,03-05-2025,3,2285,Stroke,Deceased,6,High,High Risk
+133,Mary Jones,80,M,1,14-05-2025,18-05-2025,3,9311,Hypertension,Deceased,4,Normal,High Risk
+134,Christopher Miller,46,M,10,27-02-2025,06-03-2025,2,5495,Liver Disease,Complicated,7,Normal,High Risk
+135,Brian Brown,37,F,10,13-02-2025,13-04-2025,2,9186,Liver Disease,Complicated,59,Normal,High Risk
+136,Amanda Mason,64,F,1,22-06-2025,27-06-2025,1,4065,Hypertension,Recovered,5,High,No Risk
+137,Jordan Rodgers,64,M,2,09-06-2025,11-06-2025,3,2768,Diabetes,Deceased,2,Normal,High Risk
+138,Jessica Watson,62,F,6,22-06-2025,02-07-2025,3,8733,COPD,Deceased,10,High,High Risk
+139,Edward Thornton,88,F,9,02-03-2025,11-03-2025,3,7490,Kidney Disease,Deceased,9,Normal,High Risk
+140,Randy Gutierrez,34,M,8,16-02-2025,31-03-2025,2,9342,Arthritis,Complicated,43,Normal,High Risk
+141,Victoria Cole,71,M,5,29-05-2025,01-06-2025,2,5057,Stroke,Complicated,3,Normal,High Risk
+142,Tracy Chavez,68,F,1,21-03-2025,30-03-2025,3,6289,Hypertension,Deceased,9,Normal,High Risk
+143,Kimberly Gregory,87,M,7,28-04-2025,02-05-2025,3,8645,Cancer,Deceased,4,Normal,High Risk
+144,William Webb,70,M,5,13-06-2025,16-06-2025,3,7083,Stroke,Deceased,3,High,High Risk
+145,Donna Peterson,57,F,6,27-05-2025,04-06-2025,2,7232,COPD,Complicated,8,Normal,High Risk
+146,Jessica Long,36,M,7,20-01-2025,18-04-2025,3,4161,Cancer,Deceased,88,High,High Risk
+147,Jamie Williams,38,M,3,26-05-2025,08-07-2025,3,5293,Heart Disease,Deceased,43,High,High Risk
+148,Guy Shepard,37,F,10,16-02-2025,25-02-2025,1,7797,Liver Disease,Recovered,9,Normal,No Risk
+149,Karen Mcbride,41,F,3,18-02-2025,16-05-2025,1,2946,Heart Disease,Recovered,87,Normal,No Risk
+150,Jeffery House,63,M,5,14-01-2025,06-03-2025,2,6926,Stroke,Complicated,51,Normal,High Risk
+151,Natalie Skinner,62,M,6,23-05-2025,30-05-2025,3,9811,COPD,Deceased,7,Normal,High Risk
+152,Devin James,77,F,9,08-06-2025,13-06-2025,3,8016,Kidney Disease,Deceased,5,Normal,High Risk
+153,Tami Warner,84,F,5,01-01-2025,28-03-2025,1,5335,Stroke,Recovered,86,Normal,High Risk
+154,Mrs. Carol Chambers,52,F,1,27-04-2025,19-05-2025,2,9068,Hypertension,Complicated,22,High,High Risk
+155,Traci Reyes,53,F,4,23-02-2025,28-04-2025,1,6150,Asthma,Recovered,64,Normal,No Risk
+156,Rhonda Robertson,66,M,5,28-04-2025,12-06-2025,1,9810,Stroke,Recovered,45,High,High Risk
+157,Tracy Wood,64,F,10,03-01-2025,23-01-2025,1,6895,Liver Disease,Recovered,20,Normal,No Risk
+158,Shannon Stewart,73,F,10,24-05-2025,02-06-2025,1,6873,Liver Disease,Recovered,9,Normal,High Risk
+159,Juan Malone,69,M,5,12-01-2025,04-05-2025,3,3481,Stroke,Deceased,112,Normal,High Risk
+160,Kristin Chapman,51,F,7,15-03-2025,19-03-2025,3,3901,Cancer,Deceased,4,Normal,High Risk
+161,Ann Adams,56,M,4,16-01-2025,22-01-2025,1,8305,Asthma,Recovered,6,Normal,No Risk
+162,Jesus Coleman,64,F,1,12-04-2025,30-04-2025,2,5451,Hypertension,Complicated,18,Normal,High Risk
+163,Shawn Burke,30,F,5,01-06-2025,09-06-2025,2,6064,Stroke,Complicated,8,Normal,High Risk
+164,Ruth Strong,64,F,7,05-06-2025,06-06-2025,2,8230,Cancer,Complicated,1,Normal,High Risk
+165,Michael Warren,66,M,10,27-04-2025,01-05-2025,2,2054,Liver Disease,Complicated,4,Normal,High Risk
+166,Raymond Chavez,76,M,10,08-01-2025,16-02-2025,1,9643,Liver Disease,Recovered,39,Normal,High Risk
+167,Scott Peterson,43,F,6,02-05-2025,04-05-2025,3,3823,COPD,Deceased,2,High,High Risk
+168,Frank Reid,32,M,5,02-04-2025,03-04-2025,2,7297,Stroke,Complicated,1,Normal,High Risk
+169,Shawna Webb,30,M,4,13-06-2025,19-06-2025,1,5462,Asthma,Recovered,6,Normal,No Risk
+170,Gregory Murphy,34,M,2,31-03-2025,07-04-2025,2,9516,Diabetes,Complicated,7,High,High Risk
+171,Timothy Greene,55,M,4,16-05-2025,21-05-2025,2,5079,Asthma,Complicated,5,High,High Risk
+172,Kimberly Brady,84,M,10,01-03-2025,03-03-2025,1,2832,Liver Disease,Recovered,2,Normal,High Risk
+173,Mary Fowler,43,M,10,27-06-2025,01-07-2025,3,6408,Liver Disease,Deceased,4,Normal,High Risk
+174,Alexander Bradshaw,68,F,3,28-01-2025,15-05-2025,3,4806,Heart Disease,Deceased,107,Normal,High Risk
+175,Jonathan Baird,56,F,10,11-04-2025,21-04-2025,1,7954,Liver Disease,Recovered,10,High,No Risk
+176,Rebecca Baker,38,M,1,10-02-2025,16-02-2025,3,8103,Hypertension,Deceased,6,Normal,High Risk
+177,Jennifer Sanchez,44,F,8,04-06-2025,08-06-2025,1,8102,Arthritis,Recovered,4,High,No Risk
+178,Rebecca Castaneda,44,F,5,25-05-2025,02-06-2025,1,4490,Stroke,Recovered,8,Normal,No Risk
+179,Darren Scott,55,F,4,10-06-2025,17-06-2025,1,7886,Asthma,Recovered,7,Normal,No Risk
+180,Nicole Hall,71,F,8,06-06-2025,14-06-2025,3,2327,Arthritis,Deceased,8,Normal,High Risk
+181,Gary Wade,89,M,7,21-05-2025,27-05-2025,1,9221,Cancer,Recovered,6,Normal,High Risk
+182,Kristen Wood,42,F,2,15-02-2025,17-03-2025,2,8904,Diabetes,Complicated,30,Normal,High Risk
+183,Sean Valenzuela,80,F,1,04-02-2025,28-04-2025,3,5310,Hypertension,Deceased,83,Normal,High Risk
+184,James Smith,61,M,4,14-05-2025,04-06-2025,3,5300,Asthma,Deceased,21,High,High Risk
+185,Marcus Adams,68,M,8,23-03-2025,30-04-2025,3,8722,Arthritis,Deceased,38,High,High Risk
+186,Melissa Torres,78,F,2,25-04-2025,30-04-2025,3,9218,Diabetes,Deceased,5,High,High Risk
+187,Robert Wade,81,F,3,16-02-2025,19-02-2025,2,9776,Heart Disease,Complicated,3,Normal,High Risk
+188,Benjamin White,61,F,1,02-06-2025,07-06-2025,3,5675,Hypertension,Deceased,5,Normal,High Risk
+189,James Jacobs,33,F,1,10-01-2025,17-01-2025,3,5054,Hypertension,Deceased,7,High,High Risk
+190,Kristin Underwood,59,F,3,25-02-2025,26-06-2025,1,7383,Heart Disease,Recovered,121,Normal,No Risk
+191,David Moore,66,F,5,30-01-2025,02-05-2025,3,9585,Stroke,Deceased,92,Normal,High Risk
+192,Francisco Lester,52,M,3,19-04-2025,22-04-2025,2,9970,Heart Disease,Complicated,3,Normal,High Risk
+193,Nicholas Jennings,68,F,1,05-01-2025,20-02-2025,2,4143,Hypertension,Complicated,46,Normal,High Risk
+194,Andrew Hawkins,74,F,1,29-04-2025,27-06-2025,2,7207,Hypertension,Complicated,59,High,High Risk
+195,Jonathan Potter,44,M,8,02-02-2025,20-04-2025,2,9245,Arthritis,Complicated,77,Normal,High Risk
+196,Shelly Dominguez,72,M,10,28-04-2025,02-05-2025,3,3311,Liver Disease,Deceased,4,High,High Risk
+197,Destiny Johnson,58,M,2,06-03-2025,08-07-2025,3,5191,Diabetes,Deceased,124,Normal,High Risk
+198,Catherine Case,65,M,3,26-05-2025,04-06-2025,2,8957,Heart Disease,Complicated,9,Normal,High Risk
+199,Dennis Wolfe,42,F,2,26-06-2025,05-07-2025,2,4538,Diabetes,Complicated,9,Normal,High Risk
+200,Gregory Bates,61,F,3,11-01-2025,09-03-2025,3,5983,Heart Disease,Deceased,57,Normal,High Risk
